@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue 后台 CRUD 对齐"
+  short_description: "参照现有模块统一调整 Vue 后台的表单、搜索、列表与详情页面"
+  default_prompt: "使用 $vue-admin-crud-align，参照现有模块对目标模块的增删改查字段进行整体对齐。"
